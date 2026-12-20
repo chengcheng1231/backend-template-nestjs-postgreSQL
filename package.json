@@ -1,0 +1,5 @@
+{
+  "name": "backend-template",
+  "private": true,
+  "packageManager": "pnpm@8.5.1"
+}
